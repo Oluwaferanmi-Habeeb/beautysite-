@@ -39,29 +39,31 @@ export default function Gallery() {
           </p>
         </div>
 
-        <div className={`${styles.videoContainer} fade-in delay-3`}>
-          <video
-            ref={videoRef}
-            className={styles.video}
-            src="/media/video2.mp4"
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            controls
-          />
-          <div className={styles.videoOverlay} />
-          <div className={styles.videoLabel}>
-            <span>Studio Sessions</span>
+        <div className={styles.contentWrap}>
+          <div className={`${styles.videoContainer} fade-in delay-3`}>
+            <video
+              ref={videoRef}
+              className={styles.video}
+              src="/media/video2.mp4"
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              controls
+            />
+            <div className={styles.videoOverlay} />
+            <div className={styles.videoLabel}>
+              <span>Studio Sessions</span>
+            </div>
           </div>
-        </div>
 
-        {/* Decorative quote */}
-        <blockquote className={`${styles.quote} fade-up delay-4`}>
-          <span className={styles.quoteIcon}>"</span>
-          <p>Every style we create is a reflection of your inner beauty, brought to life with our hands.</p>
-          <cite>— Patience, Founder</cite>
-        </blockquote>
+          {/* Decorative quote */}
+          <blockquote className={`${styles.quote} fade-up delay-4`}>
+            <span className={styles.quoteIcon}>"</span>
+            <p>Every style we create is a reflection of your inner beauty, brought to life with our hands.</p>
+            <cite>— Patience, Founder</cite>
+          </blockquote>
+        </div>
       </div>
     </section>
   );
