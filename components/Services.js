@@ -73,11 +73,6 @@ export default function Services() {
 
   return (
     <section className={styles.services} id="services" ref={ref}>
-      {/* Background decoration */}
-      <div className={styles.bgDeco} aria-hidden="true">
-        <span>BEAUTY</span>
-      </div>
-
       <div className={styles.container}>
         <div className={styles.header}>
           <span className="section-eyebrow fade-up">What We Offer</span>
@@ -90,20 +85,22 @@ export default function Services() {
           </p>
         </div>
 
-        <div className={styles.grid}>
+        <div className={`${styles.menuList} fade-up delay-2`}>
           {services.map((svc, i) => (
             <div
               key={svc.id}
               id={svc.id}
-              className={`${styles.card} fade-up delay-${(i % 3) + 1}`}
+              className={styles.row}
             >
-              <div className={styles.cardTop}>
-                <span className={styles.category}>{svc.category}</span>
-                <span className={styles.icon}>{svc.icon}</span>
+              <div className={styles.rowInfo}>
+                <div className={styles.rowHeader}>
+                  <h3 className={styles.rowTitle}>{svc.title}</h3>
+                  <span className={styles.category}>{svc.category}</span>
+                </div>
+                <p className={styles.rowDesc}>{svc.desc}</p>
               </div>
-              <h3 className={styles.cardTitle}>{svc.title}</h3>
-              <p className={styles.cardDesc}>{svc.desc}</p>
-              <div className={styles.cardFooter}>
+              
+              <div className={styles.rowRight}>
                 <span className={styles.price}>{svc.price}</span>
                 <a
                   href="https://wa.me/234000000000?text=Hello%2C%20I%20would%20like%20to%20book%20a%20session."
@@ -111,10 +108,10 @@ export default function Services() {
                   rel="noopener noreferrer"
                   className={styles.bookLink}
                 >
-                  Book →
+                  <span>Book Now</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
               </div>
-              <div className={styles.cardLine} />
             </div>
           ))}
         </div>
