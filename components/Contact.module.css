@@ -1,0 +1,215 @@
+.contact {
+  padding: 10rem 0;
+  background: var(--rich-dark);
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: start;
+}
+
+/* Info Side */
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 500;
+  color: var(--ivory);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.title em {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.body {
+  font-size: 0.97rem;
+  color: var(--muted);
+  line-height: 1.9;
+  margin-bottom: 2.5rem;
+}
+
+/* Details */
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  margin-bottom: 2.5rem;
+}
+
+.detailItem {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.detailIcon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.detailLabel {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+}
+
+.detailValue {
+  display: block;
+  font-size: 0.92rem;
+  color: var(--blush);
+  line-height: 1.6;
+  transition: color 0.3s ease;
+}
+
+a.detailValue:hover { color: var(--gold); }
+
+/* WhatsApp Button */
+.waBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem 2rem;
+  background: #25D366;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  width: fit-content;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.waBtn:hover {
+  background: #1ebe57;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+}
+
+/* Form */
+.formWrap {
+  background: var(--glass-bg);
+  border: 1px solid var(--border);
+  padding: 3rem;
+}
+
+.formTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--ivory);
+  margin-bottom: 2rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.fieldGroup {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.input {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  color: var(--blush);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  padding: 0.9rem 1.1rem;
+  outline: none;
+  transition: border-color 0.3s ease, background 0.3s ease;
+  border-radius: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+}
+
+.input::placeholder { color: rgba(138, 122, 109, 0.6); }
+
+.input:focus {
+  border-color: var(--gold);
+  background: rgba(201, 169, 110, 0.04);
+}
+
+/* Select arrow */
+select.input {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23c9a96e' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 2.5rem;
+  cursor: pointer;
+}
+
+select.input option { background: var(--rich-dark); color: var(--blush); }
+
+.textarea { resize: vertical; min-height: 120px; }
+
+.submit {
+  padding: 1.1rem 2rem;
+  background: var(--gold);
+  color: var(--espresso);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: none;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+}
+
+.submit::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gold-light);
+  transform: translateX(-101%);
+  transition: transform 0.4s ease;
+}
+.submit:hover::before { transform: translateX(0); }
+.submit:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(201,169,110,0.35); }
+
+@media (max-width: 900px) {
+  .container { grid-template-columns: 1fr; gap: 4rem; }
+  .fieldGroup { grid-template-columns: 1fr; }
+  .contact { padding: 7rem 0; }
+}

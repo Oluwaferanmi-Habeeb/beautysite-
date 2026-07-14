@@ -1,0 +1,105 @@
+.gallery {
+  padding: 10rem 0;
+  background: var(--rich-dark);
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+/* Video */
+.videoContainer {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.videoOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 8, 6, 0.3) 0%,
+    transparent 30%,
+    transparent 70%,
+    rgba(10, 8, 6, 0.5) 100%
+  );
+  pointer-events: none;
+}
+
+.videoLabel {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  pointer-events: none;
+}
+
+.videoLabel span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.75rem;
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: 0.25em;
+  color: var(--gold-pale);
+  text-transform: uppercase;
+  background: rgba(10, 8, 6, 0.5);
+  padding: 0.4rem 1rem;
+  backdrop-filter: blur(8px);
+}
+
+/* Quote */
+.quote {
+  text-align: center;
+  max-width: 600px;
+  margin: 5rem auto 0;
+  border: none;
+}
+
+.quoteIcon {
+  font-family: 'Playfair Display', serif;
+  font-size: 5rem;
+  color: var(--gold);
+  line-height: 0.5;
+  display: block;
+  margin-bottom: 1.5rem;
+  opacity: 0.6;
+}
+
+.quote p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+  font-style: italic;
+  color: var(--blush);
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+}
+
+.quote cite {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-style: normal;
+}
+
+@media (max-width: 700px) {
+  .gallery { padding: 7rem 0; }
+  .videoContainer { aspect-ratio: 4 / 3; }
+}
