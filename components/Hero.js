@@ -3,33 +3,53 @@ import { useEffect, useRef } from 'react';
 import styles from './Hero.module.css';
 
 export default function Hero() {
-  const videoRef = useRef(null);
+  const ref = useRef(null);
 
   useEffect(() => {
-    if (videoRef.current) {
-      videoRef.current.play().catch(() => {});
-    }
+    // Parallax effect on the background
+    const handleScroll = () => {
+      if (ref.current) {
+        const scrollY = window.scrollY;
+        const hero = ref.current;
+        const img = hero.querySelector('[data-parallax-img]');
+        if (img) {
+          img.style.transform = `translateY(${scrollY * 0.3}px)`;
+        }
+      }
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   return (
-    <section className={styles.hero} id="hero">
-      {/* Video Background */}
-      <div className={styles.videoWrap}>
-        <video
-          ref={videoRef}
-          className={styles.video}
-          src="/media/video1.mp4"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
+    <section className={styles.hero} id="hero" ref={ref}>
+      {/* Hero image background */}
+      <div className={styles.imageLayer}>
+        <img
+          src="/media/hero-bg.jpg"
+          alt=""
+          className={styles.heroImage}
+          data-parallax-img
         />
-        <div className={styles.overlay} />
       </div>
 
-      {/* Floating grain texture */}
+      {/* Dark overlay for readability */}
+      <div className={styles.overlay} />
+
+      {/* Animated gradient orbs for depth */}
+      <div className={styles.orbLayer}>
+        <div className={styles.gradientOrb1} />
+        <div className={styles.gradientOrb2} />
+        <div className={styles.gradientOrb3} />
+      </div>
+
+      {/* Grain texture overlay */}
       <div className={styles.grain} />
+
+      {/* Decorative gold line pattern */}
+      <div className={styles.decoLines}>
+        <span /><span /><span />
+      </div>
 
       <div className={styles.container}>
         {/* Content */}
@@ -50,7 +70,7 @@ export default function Hero() {
 
           <div className={styles.ctaGroup}>
             <a
-              href="https://wa.me/234000000000?text=Hello%20Patience%20Hair%20%26%20Beauty%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment."
+              href="https://wa.me/233548675642?text=Hello%20Patience%20Hair%20%26%20Beauty%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment."
               target="_blank"
               rel="noopener noreferrer"
               className={styles.primaryCta}

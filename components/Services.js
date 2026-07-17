@@ -4,7 +4,13 @@ import styles from './Services.module.css';
 
 const services = [
   {
-    icon: '✦',
+    icon: (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
+        <path d="M12 2L2 7l10 5 10-5-10-5z" />
+        <path d="M2 17l10 5 10-5" />
+        <path d="M2 12l10 5 10-5" />
+      </svg>
+    ),
     category: 'Hair',
     title: 'Hair Styling & Cuts',
     desc: 'Precision cuts and signature styles tailored to your face shape and personality.',
@@ -12,7 +18,19 @@ const services = [
     id: 'svc-hair-styling',
   },
   {
-    icon: '✦',
+    icon: (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
+        <circle cx="12" cy="12" r="3" />
+        <path d="M12 1v4" />
+        <path d="M12 19v4" />
+        <path d="M1 12h4" />
+        <path d="M19 12h4" />
+        <path d="M4.22 4.22l2.83 2.83" />
+        <path d="M16.95 16.95l2.83 2.83" />
+        <path d="M4.22 19.78l2.83-2.83" />
+        <path d="M16.95 7.05l2.83-2.83" />
+      </svg>
+    ),
     category: 'Hair',
     title: 'Colour & Highlights',
     desc: 'Balayage, ombré, full colour and dimensional highlights by expert colourists.',
@@ -20,7 +38,16 @@ const services = [
     id: 'svc-hair-colour',
   },
   {
-    icon: '✦',
+    icon: (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
+        <path d="M4 7V4h16v3" />
+        <path d="M4 17v3h16v-3" />
+        <path d="M8 12h8" />
+        <path d="M6 10v4" />
+        <path d="M18 10v4" />
+        <path d="M10 9l2 3 2-3" />
+      </svg>
+    ),
     category: 'Hair',
     title: 'Braiding & Natural Hair',
     desc: 'Box braids, cornrows, twists, locs and protective styling for all hair textures.',
@@ -28,7 +55,12 @@ const services = [
     id: 'svc-braiding',
   },
   {
-    icon: '✦',
+    icon: (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
+        <path d="M12 22c1.5-2 4-5 4-8a4 4 0 00-8 0c0 3 2.5 6 4 8z" />
+        <circle cx="12" cy="10" r="2" />
+      </svg>
+    ),
     category: 'Skin',
     title: 'Facials & Skincare',
     desc: 'Rejuvenating facials, deep cleansing and glow treatments for radiant skin.',
@@ -36,7 +68,15 @@ const services = [
     id: 'svc-facials',
   },
   {
-    icon: '✦',
+    icon: (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
+        <path d="M8 2v4" />
+        <path d="M16 2v4" />
+        <rect x="3" y="6" width="18" height="16" rx="2" />
+        <path d="M7 12h10" />
+        <path d="M7 16h7" />
+      </svg>
+    ),
     category: 'Nails',
     title: 'Nail Art & Manicure',
     desc: 'Gel, acrylic, nail art designs and luxury manicure & pedicure treatments.',
@@ -44,7 +84,14 @@ const services = [
     id: 'svc-nails',
   },
   {
-    icon: '✦',
+    icon: (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M20 21a8 8 0 00-16 0" />
+        <path d="M16 6s2-1 2-3-2-3-2-3" />
+        <path d="M8 6s-2-1-2-3 2-3 2-3" />
+      </svg>
+    ),
     category: 'Makeup',
     title: 'Makeup & Glam',
     desc: 'Flawless makeup application for weddings, events, photoshoots and everyday glam.',
@@ -92,6 +139,11 @@ export default function Services() {
               id={svc.id}
               className={styles.row}
             >
+              <div className={styles.rowLeft}>
+                <span className={styles.iconWrap}>
+                  {svc.icon}
+                </span>
+              </div>
               <div className={styles.rowInfo}>
                 <div className={styles.rowHeader}>
                   <h3 className={styles.rowTitle}>{svc.title}</h3>
@@ -103,7 +155,7 @@ export default function Services() {
               <div className={styles.rowRight}>
                 <span className={styles.price}>{svc.price}</span>
                 <a
-                  href="https://wa.me/234000000000?text=Hello%2C%20I%20would%20like%20to%20book%20a%20session."
+                  href="https://wa.me/233548675642?text=Hello%2C%20I%20would%20like%20to%20book%20a%20session."
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.bookLink}

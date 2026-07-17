@@ -31,6 +31,7 @@
   border-bottom: 1px solid var(--border);
   position: relative;
   transition: padding 0.4s var(--ease-luxury);
+  gap: 2rem;
 }
 
 .row::before {
@@ -52,9 +53,31 @@
   width: 100%;
 }
 
+/* Icon */
+.rowLeft {
+  flex-shrink: 0;
+}
+
+.iconWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--border);
+  color: var(--gold);
+  transition: border-color 0.3s var(--ease-luxury), background 0.3s var(--ease-luxury);
+}
+
+.row:hover .iconWrap {
+  border-color: var(--gold);
+  background: rgba(197, 168, 128, 0.06);
+}
+
 /* Info Column */
 .rowInfo {
-  max-width: 60%;
+  flex: 1;
+  max-width: 50%;
 }
 
 .rowHeader {

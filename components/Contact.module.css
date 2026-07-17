@@ -87,22 +87,35 @@ a.detailValue:hover { color: var(--gold); }
   align-items: center;
   gap: 0.8rem;
   padding: 1rem 2rem;
-  background: #25D366;
-  color: white;
+  background: var(--gold);
+  color: var(--espresso);
   font-family: 'Inter', sans-serif;
   font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   width: fit-content;
-  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.waBtn:hover {
-  background: #1ebe57;
-  transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+.waBtn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gold-light);
+  transform: translateX(-101%);
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
+
+.waBtn:hover::before { transform: translateX(0); }
+.waBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(197, 168, 128, 0.35);
+}
+
+.waBtn span, .waBtn svg { position: relative; z-index: 1; }
 
 /* Form */
 .formWrap {

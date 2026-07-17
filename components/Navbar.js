@@ -46,7 +46,7 @@ export default function Navbar() {
 
         {/* CTA */}
         <a
-          href="https://wa.me/234000000000?text=Hello%20Patience%20Hair%20%26%20Beauty%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment."
+          href="https://wa.me/233548675642?text=Hello%20Patience%20Hair%20%26%20Beauty%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment."
           target="_blank"
           rel="noopener noreferrer"
           className={styles.bookBtn}
@@ -74,7 +74,7 @@ export default function Navbar() {
           </a>
         ))}
         <a
-          href="https://wa.me/234000000000?text=Hello%20Patience%20Hair%20%26%20Beauty%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment."
+          href="https://wa.me/233548675642?text=Hello%20Patience%20Hair%20%26%20Beauty%20Studio%2C%20I%20would%20like%20to%20book%20an%20appointment."
           target="_blank"
           rel="noopener noreferrer"
           className={styles.mobileBook}
