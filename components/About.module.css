@@ -111,14 +111,16 @@
     bottom: -15px;
     top: 15px;
   }
-  .badge {
-    left: 20px;
-    bottom: -20px;
+  .imageWrap {
+    height: 360px;
   }
   .textSide {
     width: 100%;
     margin-left: 0;
-    padding: 3rem 2rem;
+    padding: 2rem 1.5rem;
+  }
+  .about {
+    padding: 6rem 0;
   }
 }
 
