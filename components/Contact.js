@@ -70,7 +70,7 @@ export default function Contact() {
           </h2>
           <div className="gold-line" />
           <p className={styles.body}>
-            Ready to transform your look? Reach out to us and let's create something beautiful together. We'd love to hear from you.
+            Book an appointment or visit us. We'd love to hear from you.
           </p>
 
           <div className={styles.details}>
@@ -78,7 +78,7 @@ export default function Contact() {
               {
                 icon: <LocationIcon />,
                 label: 'Location',
-                value: '123 Beauty Avenue,\nLagos, Nigeria',
+                value: 'Accra, Ghana',
                 id: 'contact-location',
               },
               {
@@ -91,7 +91,7 @@ export default function Contact() {
               {
                 icon: <ClockIcon />,
                 label: 'Opening Hours',
-                value: 'Mon – Sat: 8am – 7pm\nSunday: 10am – 4pm',
+                value: 'Contact for hours',
                 id: 'contact-hours',
               },
             ].map((d) => (
@@ -135,7 +135,7 @@ export default function Contact() {
                   name="name"
                   className={styles.input}
                   type="text"
-                  placeholder="e.g. Adaeze Johnson"
+                  placeholder="Your name"
                   value={form.name}
                   onChange={handleChange}
                   required
@@ -148,7 +148,7 @@ export default function Contact() {
                   name="phone"
                   className={styles.input}
                   type="tel"
-                  placeholder="e.g. +234 800 000 0000"
+                  placeholder="e.g. +233 500 000 000"
                   value={form.phone}
                   onChange={handleChange}
                   required
@@ -170,9 +170,8 @@ export default function Contact() {
                 <option value="Hair Styling & Cuts">Hair Styling & Cuts</option>
                 <option value="Colour & Highlights">Colour & Highlights</option>
                 <option value="Braiding & Natural Hair">Braiding & Natural Hair</option>
-                <option value="Facials & Skincare">Facials & Skincare</option>
-                <option value="Nail Art & Manicure">Nail Art & Manicure</option>
-                <option value="Makeup & Glam">Makeup & Glam</option>
+                <option value="Natural Hair Care">Natural Hair Care</option>
+                <option value="Extensions & Weaves">Extensions & Weaves</option>
                 <option value="Other">Other</option>
               </select>
             </div>

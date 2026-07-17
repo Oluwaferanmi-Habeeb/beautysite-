@@ -11,10 +11,8 @@ const services = [
         <path d="M2 12l10 5 10-5" />
       </svg>
     ),
-    category: 'Hair',
     title: 'Hair Styling & Cuts',
-    desc: 'Precision cuts and signature styles tailored to your face shape and personality.',
-    price: 'From ₦5,000',
+    desc: 'Precision cutting, blow-dries, and styling for all hair types.',
     id: 'svc-hair-styling',
   },
   {
@@ -31,10 +29,8 @@ const services = [
         <path d="M16.95 7.05l2.83-2.83" />
       </svg>
     ),
-    category: 'Hair',
     title: 'Colour & Highlights',
-    desc: 'Balayage, ombré, full colour and dimensional highlights by expert colourists.',
-    price: 'From ₦15,000',
+    desc: 'Balayage, ombré, full colour, and highlights.',
     id: 'svc-hair-colour',
   },
   {
@@ -48,55 +44,41 @@ const services = [
         <path d="M10 9l2 3 2-3" />
       </svg>
     ),
-    category: 'Hair',
     title: 'Braiding & Natural Hair',
-    desc: 'Box braids, cornrows, twists, locs and protective styling for all hair textures.',
-    price: 'From ₦8,000',
+    desc: 'Box braids, cornrows, twists, locs, and protective styling.',
     id: 'svc-braiding',
   },
   {
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
-        <path d="M12 22c1.5-2 4-5 4-8a4 4 0 00-8 0c0 3 2.5 6 4 8z" />
-        <circle cx="12" cy="10" r="2" />
+        <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
       </svg>
     ),
-    category: 'Skin',
-    title: 'Facials & Skincare',
-    desc: 'Rejuvenating facials, deep cleansing and glow treatments for radiant skin.',
-    price: 'From ₦10,000',
-    id: 'svc-facials',
+    title: 'Natural Hair Care',
+    desc: 'Deep conditioning, treatments, and maintenance for natural hair.',
+    id: 'svc-natural-hair',
   },
   {
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
-        <path d="M8 2v4" />
-        <path d="M16 2v4" />
-        <rect x="3" y="6" width="18" height="16" rx="2" />
-        <path d="M7 12h10" />
-        <path d="M7 16h7" />
+        <path d="M12 20h9" />
+        <path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z" />
       </svg>
     ),
-    category: 'Nails',
-    title: 'Nail Art & Manicure',
-    desc: 'Gel, acrylic, nail art designs and luxury manicure & pedicure treatments.',
-    price: 'From ₦4,000',
-    id: 'svc-nails',
+    title: 'Extensions & Weaves',
+    desc: 'Sew-ins, wigs, and custom extensions.',
+    id: 'svc-extensions',
   },
   {
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
-        <circle cx="12" cy="8" r="4" />
-        <path d="M20 21a8 8 0 00-16 0" />
-        <path d="M16 6s2-1 2-3-2-3-2-3" />
-        <path d="M8 6s-2-1-2-3 2-3 2-3" />
+        <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+        <circle cx="12" cy="7" r="4" />
       </svg>
     ),
-    category: 'Makeup',
-    title: 'Makeup & Glam',
-    desc: 'Flawless makeup application for weddings, events, photoshoots and everyday glam.',
-    price: 'From ₦12,000',
-    id: 'svc-makeup',
+    title: 'Consultation',
+    desc: 'Personalised advice on styles, treatments, and hair care.',
+    id: 'svc-consultation',
   },
 ];
 
@@ -122,14 +104,11 @@ export default function Services() {
     <section className={styles.services} id="services" ref={ref}>
       <div className={styles.container}>
         <div className={styles.header}>
-          <span className="section-eyebrow fade-up">What We Offer</span>
+          <span className="section-eyebrow fade-up">Services</span>
           <h2 className={`section-title fade-up delay-1`}>
-            Our Signature<br /><em style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Services</em>
+            What We<br /><em style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Do</em>
           </h2>
           <div className="gold-line center fade-up delay-2" />
-          <p className={`section-subtitle fade-up delay-2`} style={{ margin: '0 auto', textAlign: 'center' }}>
-            Every service is a ritual. We combine skill, intention and the finest products to deliver results that go beyond expectations.
-          </p>
         </div>
 
         <div className={`${styles.menuList} fade-up delay-2`}>
@@ -147,15 +126,13 @@ export default function Services() {
               <div className={styles.rowInfo}>
                 <div className={styles.rowHeader}>
                   <h3 className={styles.rowTitle}>{svc.title}</h3>
-                  <span className={styles.category}>{svc.category}</span>
                 </div>
                 <p className={styles.rowDesc}>{svc.desc}</p>
               </div>
               
               <div className={styles.rowRight}>
-                <span className={styles.price}>{svc.price}</span>
                 <a
-                  href="https://wa.me/233548675642?text=Hello%2C%20I%20would%20like%20to%20book%20a%20session."
+                  href={`https://wa.me/233548675642?text=${encodeURIComponent(`Hello, I would like to book a session for ${svc.title}.`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.bookLink}

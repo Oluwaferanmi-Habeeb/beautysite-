@@ -197,155 +197,6 @@
   opacity: 1;
 }
 
-/* ============ BEHIND THE SCENES / STORY ============ */
-.storySection {
-  position: relative;
-  padding: 6rem 0;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
-
-.storyInner {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 5rem;
-  align-items: center;
-}
-
-.storyContent {
-  display: flex;
-  flex-direction: column;
-}
-
-.storyTitle {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(2.5rem, 5vw, 3.6rem);
-  font-weight: 500;
-  color: var(--ivory);
-  line-height: 1.15;
-  margin-bottom: 1rem;
-}
-
-.storyTitle em {
-  color: var(--gold);
-  font-style: italic;
-}
-
-.storyBody {
-  font-family: 'Inter', sans-serif;
-  font-size: 0.95rem;
-  font-weight: 300;
-  color: var(--muted);
-  line-height: 1.85;
-  max-width: 44ch;
-  margin-bottom: 2.5rem;
-}
-
-.storyCta {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.7rem;
-  padding: 1.1rem 2.4rem;
-  background: var(--gold);
-  color: var(--espresso);
-  font-family: 'Inter', sans-serif;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  position: relative;
-  overflow: hidden;
-  transition: transform 0.3s var(--ease-luxury), box-shadow 0.3s var(--ease-luxury);
-  width: fit-content;
-}
-
-.storyCta::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: var(--gold-light);
-  transform: translateX(-101%);
-  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-}
-
-.storyCta:hover::before { transform: translateX(0); }
-.storyCta:hover { transform: translateY(-2px); box-shadow: 0 12px 36px rgba(201,169,110,0.4); }
-.storyCta span, .storyCta svg { position: relative; z-index: 1; }
-
-/* Story Visual Side */
-.storyVisual {
-  position: relative;
-  height: 380px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--glass-bg);
-  border: 1px solid var(--border);
-  overflow: hidden;
-}
-
-/* Decorative lines */
-.storyDecoLines {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 2rem;
-  pointer-events: none;
-}
-
-.storyDecoLine {
-  width: 1px;
-  height: 70%;
-  background: linear-gradient(
-    to bottom,
-    transparent,
-    rgba(197, 168, 128, 0.12) 20%,
-    rgba(197, 168, 128, 0.08) 80%,
-    transparent
-  );
-}
-
-.storyDecoLine:nth-child(2) {
-  height: 50%;
-}
-
-.storyDecoLine:nth-child(3) {
-  height: 35%;
-}
-
-/* Floating badge */
-.storyBadge {
-  position: relative;
-  z-index: 1;
-  text-align: center;
-  background: rgba(9, 9, 8, 0.8);
-  border: 1px solid rgba(197, 168, 128, 0.2);
-  padding: 2.5rem 3.5rem;
-  backdrop-filter: blur(12px);
-}
-
-.storyBadgeNum {
-  display: block;
-  font-family: 'Playfair Display', serif;
-  font-size: 4.5rem;
-  font-weight: 400;
-  color: var(--gold);
-  line-height: 0.9;
-  margin-bottom: 0.5rem;
-}
-
-.storyBadgeText {
-  font-family: 'Inter', sans-serif;
-  font-size: 0.65rem;
-  font-weight: 500;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  color: var(--blush);
-  line-height: 1.5;
-}
-
 /* ============ RESPONSIVE ============ */
 @media (max-width: 1024px) {
   .grid {
@@ -360,14 +211,7 @@
     grid-column: span 2;
     grid-row: span 2;
   }
-  .storyInner {
-    grid-template-columns: 1fr;
-    gap: 3rem;
-  }
-  .storyVisual {
-    height: 300px;
-    order: -1;
-  }
+
 }
 
 @media (max-width: 600px) {
@@ -382,10 +226,5 @@
     grid-column: span 1;
     grid-row: span 1;
   }
-  .storyBadge {
-    padding: 2rem 2.5rem;
-  }
-  .storyBadgeNum {
-    font-size: 3rem;
-  }
+
 }

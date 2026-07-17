@@ -48,8 +48,8 @@ export default function Footer() {
           <span className={styles.brandScript}>Patience</span>
           <span className={styles.brandSub}>Hair & Beauty Studio</span>
           <p className={styles.tagline}>
-            Where every strand tells your story.<br />
-            Crafting beauty with intention & grace.
+            Hair studio based in Accra, Ghana.<br />
+            Braiding, styling, colour, and natural hair care.
           </p>
         </div>
 
@@ -73,7 +73,7 @@ export default function Footer() {
         {/* Services */}
         <div className={styles.col}>
           <h4 className={styles.colTitle}>Services</h4>
-          {['Hair Styling', 'Colour & Highlights', 'Braiding', 'Facials', 'Nail Art', 'Makeup'].map((s) => (
+          {['Hair Styling', 'Colour & Highlights', 'Braiding', 'Natural Hair Care', 'Extensions'].map((s) => (
             <span key={s} className={styles.link}>{s}</span>
           ))}
         </div>
@@ -97,8 +97,7 @@ export default function Footer() {
             ))}
           </div>
           <p className={styles.address}>
-            123 Beauty Avenue,<br />
-            Lagos, Nigeria<br />
+            Accra, Ghana<br />
             +233 548 675 642
           </p>
         </div>
